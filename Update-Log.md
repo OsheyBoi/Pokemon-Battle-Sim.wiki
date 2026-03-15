@@ -1,3 +1,12 @@
+[V3.1 Bug Fix ](https://github.com/OsheyBoi/Pokemon-Battle-Sim/releases/tag/V3.1)
+
+Additions:
+Add more info in code about what diffrent lines do
+
+Bug Fixes:
+Fixed Ending Screen Crash
+
+
 [V3.0 Favs of Freinds](https://github.com/OsheyBoi/Pokemon-Battle-Sim/releases/tag/V3.0)
 
 - Loading Screen/Logo
