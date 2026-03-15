@@ -1,4 +1,4 @@
-[V3.1 Bug Fix ](https://github.com/OsheyBoi/Pokemon-Battle-Sim/releases/tag/V3.1)
+[V3.1 Bug Fix ](https://github.com/OsheyBoi/Pokemon-Battle-Sim/releases/tag/V3.1_Fix)
 
 Additions:
 Add more info in code about what diffrent lines do
